@@ -1,0 +1,3 @@
+101,Notebook,3500 
+102,Mouse,80 
+103,Teclado,120 
